@@ -16,7 +16,7 @@ layout: homepage
   <li class="news-more"><strong class="news-date">[Oct. 2025]</strong><span class="news-text">Named a Top Reviewer at NeurIPS 2025.</span></li>
   <li class="news-more"><strong class="news-date">[Jun. 2024]</strong><span class="news-text">I joined Huawei Noah's Ark Lab in London as a research intern.</span></li>
   <li class="news-more"><strong class="news-date">[Jun. 2024]</strong><span class="news-text">We organized the <a href="https://3dcompat-dataset.org/workshop/C3DV24/">Compositional 3D Vision Workshop</a> at CVPR 2024.</span></li>
-  <li class="news-more"><strong class="news-date">[Mar. 2024]</strong><span class="news-text">Our paper <a href="https://arxiv.org/abs/2304.02061">Generating Continual Human Motion in Diverse 3D Scenes</a> was presented at 3DV 2024 in Davos.</span></li>
+  <li class="news-more"><strong class="news-date">[Mar. 2024]</strong><span class="news-text"><a href="https://arxiv.org/abs/2304.02061">Generating Continual Human Motion in Diverse 3D Scenes</a> was presented at 3DV 2024 in Davos.</span></li>
   <li class="news-more"><strong class="news-date">[Feb. 2024]</strong><span class="news-text">Website online!</span></li>
 </ul>
 
