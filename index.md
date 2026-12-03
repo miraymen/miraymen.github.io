@@ -6,17 +6,18 @@ layout: homepage
 ## News
 
 <ul id="news-list">
-  <li><strong>[Nov. 2026]</strong> New preprint on agentic reconstruction of avatars, <a href="https://miraymen.github.io/avataranyone/">AvatarAnyone</a>, is online!</li>
-  <li><strong>[Sep. 2026]</strong> Named a Top Reviewer at NeurIPS 2026.</li>
-  <li><strong>[Jul. 2026]</strong> Named an <a href="https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer">Outstanding Reviewer</a> at ECCV 2026!</li>
-  <li><strong>[Jul. 2026]</strong> Selected for the Doctoral Consortium at ECCV 2026!</li>
-  <li><strong>[Jun. 2026]</strong> Two papers, <a href="https://miraymen.github.io/ahoy/">AHOY!</a> and <a href="https://miraymen.github.io/raga/">RAGA</a>, accepted at ECCV 2026!</li>
-  <li class="news-more"><strong>[Nov. 2025]</strong> I spent a wonderful summer interning at Snap Research in New York City.</li>
-  <li class="news-more"><strong>[Oct. 2025]</strong> Named a Top Reviewer at NeurIPS 2025.</li>
-  <li class="news-more"><strong>[Jun. 2024]</strong> I joined Huawei Noah's Ark Lab in London as a research intern.</li>
-  <li class="news-more"><strong>[Jun. 2024]</strong> We organized the <a href="https://3dcompat-dataset.org/workshop/C3DV24/">Compositional 3D Vision Workshop</a> at CVPR 2024.</li>
-  <li class="news-more"><strong>[Mar. 2024]</strong> Our paper <a href="https://arxiv.org/abs/2304.02061">Generating Continual Human Motion in Diverse 3D Scenes</a> was presented at 3DV 2024 in Davos.</li>
-  <li class="news-more"><strong>[Feb. 2024]</strong> Website online!</li>
+  <li><strong class="news-date">[Nov. 2026]</strong><span class="news-text">New preprint on agentic reconstruction of avatars, <a href="https://miraymen.github.io/avataranyone/">AvatarAnyone</a>, is online!</span></li>
+  <li><strong class="news-date">[Nov. 2026]</strong><span class="news-text"><a href="https://miraymen.github.io/gaspacho/">GASPACHO</a> accepted at 3DV 2027!</span></li>
+  <li><strong class="news-date">[Sep. 2026]</strong><span class="news-text">Named a Top Reviewer at NeurIPS 2026.</span></li>
+  <li><strong class="news-date">[Jul. 2026]</strong><span class="news-text">Named an <a href="https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer">Outstanding Reviewer</a> at ECCV 2026!</span></li>
+  <li><strong class="news-date">[Jul. 2026]</strong><span class="news-text">Selected for the Doctoral Consortium at ECCV 2026!</span></li>
+  <li><strong class="news-date">[Jun. 2026]</strong><span class="news-text">Two papers, <a href="https://miraymen.github.io/ahoy/">AHOY!</a> and <a href="https://miraymen.github.io/raga/">RAGA</a>, accepted at ECCV 2026!</span></li>
+  <li class="news-more"><strong class="news-date">[Nov. 2025]</strong><span class="news-text">I spent a wonderful summer interning at Snap Research in New York City.</span></li>
+  <li class="news-more"><strong class="news-date">[Oct. 2025]</strong><span class="news-text">Named a Top Reviewer at NeurIPS 2025.</span></li>
+  <li class="news-more"><strong class="news-date">[Jun. 2024]</strong><span class="news-text">I joined Huawei Noah's Ark Lab in London as a research intern.</span></li>
+  <li class="news-more"><strong class="news-date">[Jun. 2024]</strong><span class="news-text">We organized the <a href="https://3dcompat-dataset.org/workshop/C3DV24/">Compositional 3D Vision Workshop</a> at CVPR 2024.</span></li>
+  <li class="news-more"><strong class="news-date">[Mar. 2024]</strong><span class="news-text">Our paper <a href="https://arxiv.org/abs/2304.02061">Generating Continual Human Motion in Diverse 3D Scenes</a> was presented at 3DV 2024 in Davos.</span></li>
+  <li class="news-more"><strong class="news-date">[Feb. 2024]</strong><span class="news-text">Website online!</span></li>
 </ul>
 
 <a href="#" id="news-toggle" role="button">Show more</a>
@@ -24,6 +25,10 @@ layout: homepage
 <style>
   #news-list .news-more { display: none; }
   #news-list.expanded .news-more { display: list-item; }
+  /* dates in a fixed-width column, both brackets lined up; wrapped text hangs under the text, not the date */
+  #news-list .news-date { float: left; width: 5.15em; margin-right: 0.6em; white-space: nowrap;
+    text-align: justify; text-align-last: justify; font-variant-numeric: tabular-nums; }
+  #news-list .news-text { display: flow-root; }
 </style>
 <script>
 (function() {

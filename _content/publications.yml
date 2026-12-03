@@ -60,21 +60,6 @@ main:
       }
     image: ./assets/img/aha.mp4
 
-  - title: "GASPACHO: Gaussian Splatting for Controllable Humans and Objects"
-    authors: <strong>Aymen Mir</strong>, Arthur Moreau, Helisa Dhamo, Zhensong Zhang, <a href="https://virtualhumans.mpi-inf.mpg.de/people/pons-moll.html">Gerard Pons-Moll</a>, Eduardo Perez-Pellitero
-    conference_short:
-    conference:
-    pdf: http://arxiv.org/abs/2503.09342
-    page: https://miraymen.github.io/gaspacho/
-    bibtex: |
-      @article{mir2025gaspacho,
-        title   = {GASPACHO: Gaussian Splatting for Controllable Humans and Objects},
-        author  = {Mir, Aymen and Moreau, Arthur and Dhamo, Helisa and Zhang, Zhensong and Pons-Moll, Gerard and Perez-Pellitero, Eduardo},
-        journal = {arXiv preprint arXiv:2503.09342},
-        year    = {2025}
-      }
-    image: ./assets/img/gaspacho.mp4
-
   - title: FishNet++ - Analyzing the capabilities of Multimodal Large Language Models in marine biology
     authors: <a href="https://faixan-khan.github.io/">Faizan Farooq Khan</a>, <a href="https://github.com/yradwan147">Yousef Radwan</a>, <a href="https://eslambakr.github.io/">Eslam Abdelrahman</a>, <a href="https://cemse.kaust.edu.sa/profiles/abdulwahab-felemban">Abdulwahab Felemban</a>, <strong>Aymen Mir</strong>, <a href="https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/biologie/institute/evolution-und-oekologie/lehrbereiche/animal-evolutionary-ecology/people/nico-michiels/">Nico K. Michiels</a>, <a href="https://reefecology.kaust.edu.sa/people/details/andrew-temple">Andrew J. Temple</a>, <a href="https://reefecology.kaust.edu.sa/people/details/prof.-michael-berumen">Michael L. Berumen</a>, <a href="https://www.mohamed-elhoseiny.com/">Mohamed Elhoseiny</a>
     conference_short:  
@@ -89,6 +74,21 @@ main:
         year    = {2025}
       }
     image: ./assets/img/fish.png
+
+  - title: "GASPACHO: Gaussian Splatting for Controllable Humans and Objects"
+    authors: <strong>Aymen Mir</strong>, Arthur Moreau, Helisa Dhamo, <a href="https://peterwonka.net/">Peter Wonka</a>, <a href="https://virtualhumans.mpi-inf.mpg.de/people/pons-moll.html">Gerard Pons-Moll</a>, Zhensong Zhang, Eduardo Pérez-Pellitero
+    conference_short: 3DV
+    conference: International Conference on 3D Vision <strong>(3DV)</strong>, 2027.
+    pdf: https://arxiv.org/abs/2503.09342
+    page: https://miraymen.github.io/gaspacho/
+    bibtex: |
+      @inproceedings{mir2027gaspacho,
+        title     = {GASPACHO: Gaussian Splatting for Controllable Humans and Objects},
+        author    = {Mir, Aymen and Moreau, Arthur and Dhamo, Helisa and Wonka, Peter and Pons-Moll, Gerard and Zhang, Zhensong and Perez-Pellitero, Eduardo},
+        booktitle = {International Conference on 3D Vision (3DV)},
+        year      = {2027}
+      }
+    image: ./assets/img/gaspacho.mp4
 
   - title: Generating Continual Human Motion in Diverse 3D Scenes
     authors: <strong>Aymen Mir</strong>, <a href="https://www.xavierpuigf.com/">Xavier Puig</a>, <a href="https://people.eecs.berkeley.edu/~kanazawa/">Angjoo Kanazawa</a>, <a href="https://virtualhumans.mpi-inf.mpg.de/people/pons-moll.html">Gerard Pons-Moll</a>
