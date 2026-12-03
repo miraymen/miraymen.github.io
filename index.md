@@ -94,6 +94,7 @@ layout: homepage
 <h4 style="margin:0 10px 0;">Thesis Supervision</h4>
 <ul style="margin:0 0 5px;">
   <li>Oct. 2026 – present: <autocolor>MEng thesis, Qichao Wang, Imperial College London</autocolor></li>
+  <li>Oct. 2026 – present: <autocolor>MEng thesis, Josh Killa, Imperial College London</autocolor></li>
   <li>Dec. 2022 – May 2023: <autocolor>Bachelor thesis, Janik Jehkul, University of Tübingen</autocolor></li>
 </ul>
 </div>
