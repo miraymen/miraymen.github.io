@@ -54,13 +54,13 @@ layout: homepage
 <h4 style="margin:0 10px 0;">Conference Reviewers</h4>
 
 <ul style="margin:0 0 5px;">
-  <li><a href="https://cvpr.thecvf.com/"><autocolor>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2022–2026</autocolor></a></li>
+  <li><a href="https://cvpr.thecvf.com/"><autocolor>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2022–2027</autocolor></a></li>
   <li><a href="https://iccv.thecvf.com/"><autocolor>IEEE/CVF International Conference on Computer Vision (ICCV) 2021, 2023, 2025</autocolor></a></li>
   <li><a href="https://eccv.ecva.net/"><autocolor>European Conference on Computer Vision (ECCV) 2020, 2022, 2024, 2026</autocolor></a></li>
   <li><a href="https://3dvconf.github.io/"><autocolor>International Conference on 3D Vision (3DV) 2021, 2027</autocolor></a></li>
   <li><a href="https://neurips.cc/"><autocolor>Advances in Neural Information Processing Systems (NeurIPS) 2023, 2025, 2026</autocolor></a></li>
   <li><a href="https://iclr.cc/"><autocolor>International Conference on Learning Representations (ICLR) 2026, 2027</autocolor></a></li>
-  <li><a href="https://icml.cc/"><autocolor>International Conference on Machine Learning (ICML) 2024</autocolor></a></li>
+  <li><a href="https://icml.cc/"><autocolor>International Conference on Machine Learning (ICML) 2024, 2027</autocolor></a></li>
   <li><a href="https://aaai.org/"><autocolor>AAAI Conference on Artificial Intelligence (AAAI) 2025</autocolor></a></li>
   <li><a href="https://www.siggraph.org/"><autocolor>SIGGRAPH 2023</autocolor></a></li>
   <li><a href="https://www.eg.org/"><autocolor>Eurographics 2025</autocolor></a></li>
