@@ -45,6 +45,13 @@
     buf.push({ t: "view", ts: t0, d: { u: (location.pathname + location.search).slice(0, 400), r: d.referrer || "", ti: (d.title || "").slice(0, 200), c: c } });
     send(false);
 
+    // round trip to the collector, measured by the browser (works over HTTP/2 and HTTP/3): the second request reuses
+    // the connection, so its time is close to the network delay
+    try {
+      var R = E.replace(/\/e$/, "/r"), ping = function () { var a = performance.now(); return fetch(R, { mode: "cors", credentials: "omit", cache: "no-store" }).then(function () { return performance.now() - a; }); };
+      setTimeout(function () { ping().then(ping).then(function (ms) { buf.push({ t: "net", ts: now(), d: { rtt: Math.round(ms) } }); }).catch(function () {}); }, 1200);
+    } catch (e) {}
+
     // page load timing, once known
     w.addEventListener("load", function () {
       setTimeout(function () {
